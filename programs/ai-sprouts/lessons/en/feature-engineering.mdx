@@ -85,7 +85,7 @@ import pandas as pd
 # Original: colour = ['red', 'green', 'blue', 'red']
 df = pd.DataFrame({'colour': ['red', 'green', 'blue', 'red']})
 
-encoded = pd.get_dummies(df['colour'], prefix='colour')
+encoded = pd.get_dummies(df['colour'], prefix='colour', dtype=int)
 print(encoded)
 
 #    colour_blue  colour_green  colour_red
